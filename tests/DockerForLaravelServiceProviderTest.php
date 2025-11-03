@@ -1,6 +1,6 @@
 <?php
 
-namespace PMT\DockerForLaravel\Tests;
+namespace MalickTeuwDev\DockerForLaravel\Tests;
 
 use PMT\DockerForLaravel\DockerForLaravelServiceProvider;
 use Illuminate\Support\Facades\Artisan;

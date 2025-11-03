@@ -1,5 +1,5 @@
-{
-    "name": "pmt/docker-for-laravel",
+ {
+    "name": "malickteuwdev/docker-for-laravel",
     "description": "A complete Docker setup for Laravel applications with PostgreSQL, Nginx, and PHP-FPM",
     "type": "library",
     "license": "MIT",
@@ -30,7 +30,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "PMT\\DockerForLaravel\\DockerForLaravelServiceProvider"
+                "MalickTeuwDev\\DockerForLaravel\\DockerForLaravelServiceProvider"
             ]
         }
     },

@@ -1,17 +1,17 @@
 <?php
 
-namespace PMT\DockerForLaravel;
+namespace MalickTeuwDev\DockerForLaravel;
 
 use Illuminate\Support\ServiceProvider;
-use PMT\DockerForLaravel\Commands\DockerInitCommand;
-use PMT\DockerForLaravel\Commands\DockerStartCommand;
-use PMT\DockerForLaravel\Commands\DockerStopCommand;
-use PMT\DockerForLaravel\Commands\DockerRebuildCommand;
-use PMT\DockerForLaravel\Commands\DockerShellCommand;
-use PMT\DockerForLaravel\Commands\DockerDbShellCommand;
-use PMT\DockerForLaravel\Commands\DockerArtisanCommand;
-use PMT\DockerForLaravel\Commands\DockerDeployProdCommand;
-use PMT\DockerForLaravel\Commands\DockerSyncDbCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerInitCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerStartCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerStopCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerRebuildCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerShellCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerDbShellCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerArtisanCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerDeployProdCommand;
+use MalickTeuwDev\DockerForLaravel\Commands\DockerSyncDbCommand;
 
 class DockerForLaravelServiceProvider extends ServiceProvider
 {

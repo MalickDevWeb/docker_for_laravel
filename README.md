@@ -1,8 +1,8 @@
 # Docker for Laravel
 
-[![Latest Version](https://img.shields.io/packagist/v/pmt/docker-for-laravel.svg)](https://packagist.org/packages/pmt/docker-for-laravel)
-[![PHP Version](https://img.shields.io/packagist/php-v/pmt/docker-for-laravel.svg)](https://packagist.org/packages/pmt/docker-for-laravel)
-[![License](https://img.shields.io/packagist/l/pmt/docker-for-laravel.svg)](https://packagist.org/packages/pmt/docker-for-laravel)
+[![Latest Version](https://img.shields.io/packagist/v/malickteuwdev/docker-for-laravel.svg)](https://packagist.org/packages/malickteuwdev/docker-for-laravel)
+[![PHP Version](https://img.shields.io/packagist/php-v/malickteuwdev/docker-for-laravel.svg)](https://packagist.org/packages/malickteuwdev/docker-for-laravel)
+[![License](https://img.shields.io/packagist/l/malickteuwdev/docker-for-laravel.svg)](https://packagist.org/packages/malickteuwdev/docker-for-laravel)
 
 A complete Docker setup for Laravel applications with PostgreSQL database, Nginx web server, and PHP-FPM. This package provides an easy-to-use environment for developing and deploying Laravel applications.
 
@@ -22,7 +22,7 @@ A complete Docker setup for Laravel applications with PostgreSQL database, Nginx
 ### Via Composer
 
 ```bash
-composer require pmt/docker-for-laravel --dev
+composer require malickteuwdev/docker-for-laravel --dev
 ```
 
 Or add it manually to your `composer.json`:
@@ -30,7 +30,7 @@ Or add it manually to your `composer.json`:
 ```json
 {
     "require-dev": {
-        "pmt/docker-for-laravel": "^1.0"
+        "malickteuwdev/docker-for-laravel": "^1.0"
     }
 }
 ```
@@ -118,7 +118,7 @@ php artisan docker:start
 
 Or using the script directly:
 ```bash
-bash vendor/pmt/docker-for-laravel/docker/scripts/init.sh
+bash vendor/malickteuwdev/docker-for-laravel/docker/scripts/init.sh
 ```
 
 ### Stopping the Application
@@ -185,7 +185,7 @@ php artisan docker:deploy-prod
 
 Or using the script directly:
 ```bash
-bash vendor/pmt/docker-for-laravel/docker/scripts/deploy_prod.sh
+bash vendor/malickteuwdev/docker-for-laravel/docker/scripts/deploy_prod.sh
 ```
 
 This script will:
@@ -206,7 +206,7 @@ php artisan docker:sync-db
 
 Or using the script directly:
 ```bash
-bash vendor/pmt/docker-for-laravel/docker/scripts/sync_db.sh
+bash vendor/malickteuwdev/docker-for-laravel/docker/scripts/sync_db.sh
 ```
 
 Choose between:
@@ -238,7 +238,7 @@ The package registers a service provider that adds the following Artisan command
 To publish the Docker configuration files to your project:
 
 ```bash
-php artisan vendor:publish --provider="PMT\DockerForLaravel\DockerForLaravelServiceProvider"
+php artisan vendor:publish --provider="MalickTeuwDev\DockerForLaravel\DockerForLaravelServiceProvider"
 ```
 
 This will copy the Docker files to your project's root directory.
